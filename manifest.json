@@ -1,0 +1,10 @@
+{
+  "id": "thesis-word-count",
+  "name": "论文进度统计",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "统计当前笔记或所在文件夹的字数，设定目标字数显示进度条：写论文、毕业设计看进度用。",
+  "author": "小猫Lolita日记",
+  "authorUrl": "https://github.com/haitaibaobaobao-sketch",
+  "isDesktopOnly": false
+}
